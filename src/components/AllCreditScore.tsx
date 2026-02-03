@@ -5,19 +5,19 @@ import Button from "./Button";
 const AllCreditScore = () => {
   return (
     <section className=" bg-white ">
-      <div className="wrapper flex justify-center  flex-col md:flex-row items-start  p-8 md:p-16">
+      <div className="wrapper flex justify-center  flex-col md:flex-row items-start  p-8 md:px-16">
         {/* Left side */}
         <div className="flex-1">
-          <h2 className="text-5xl text-black md:text-5xl font-extrabold mb-6 w-[247px]">
+          <h2 className="text-5xl text-black md:text-6xl font-bold font-abcgravity mb-6 w-[247px]">
             All credit <br />
             scores welcome
           </h2>
-          <p className="mb-6 text-black w-[412px]">
+          <p className="mb-6 text-gray-700 w-[412px] pt-52 text-xl font-gtamerica font-thin">
             A credit score isn&apos;t your whole story. Link a bank account to
             show real-time money habits and if you&apos;re ready for credit.
           </p>
           <Button/>
-          <p className="mt-4 text-xs text-gray-500 font-medium">
+          <p className="mt-6 text-xs text-gray-500 font-medium">
             Tilt Line of Credit issued by FinWise Bank.
           </p>
         </div>

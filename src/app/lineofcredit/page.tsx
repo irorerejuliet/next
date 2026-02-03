@@ -1,12 +1,16 @@
 import AllCreditScore from '@/components/AllCreditScore'
-import React from 'react'
+import CreditBuildingBlock from '@/components/CreditBuildingBlock';
+import CreditHero from '@/components/CreditHero'
+
 
 const page = () => {
   return (
     <div>
-      <AllCreditScore/>
+      <CreditHero />
+      <AllCreditScore />
+      <CreditBuildingBlock/>
     </div>
-  )
+  );
 }
 
 export default page

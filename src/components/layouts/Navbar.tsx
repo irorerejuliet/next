@@ -5,8 +5,13 @@ import Link from "next/link";
 import { useState } from "react";
 import { GiHamburgerMenu } from "react-icons/gi";
 import { FaTimes } from "react-icons/fa";
+import { usePathname } from "next/navigation";
 
 const Navbar = () => {
+  const mainNavbar = ["/", "/cashadvance"];
+  const pathname = usePathname();
+
+
   const [isOpen, setIsOpen] = useState(false);
 
   const toggleMenu = () => {
@@ -30,18 +35,31 @@ const Navbar = () => {
       </div>
 
       {/* Navbar */}
-      <nav className="sticky top-0 z-50 bg-black text-white">
+      <nav
+        className={`${mainNavbar.includes(pathname) ? "bg-black text-white" : "bg-[#F7F5EF] text-black"}sticky top-0 z-50 bg-white text-black`}
+      >
         <div className="w-full max-w-7xl mx-auto px-4 py-5 flex justify-between items-center">
           {/* Logo */}
-          <Link href="/">
-            <Image
-              src="/images/logo.svg"
-              alt="logo"
-              className="size-16 invert"
-              width={64}
-              height={64}
-            />
-          </Link>
+          {mainNavbar.includes(pathname) ? (
+            <Link href="/">
+              <Image
+                src="/images/logo.svg"
+                alt="logo"
+                className="size-16 invert"
+                width={64}
+                height={64}
+              />
+            </Link>
+          ) : (
+            <Link href="/">
+              <Image
+                src="/images/logo.svg"
+                alt="logo"
+                width={64}
+                height={64}
+              />
+            </Link>
+          )}
 
           {/* Mobile toggle */}
           <button onClick={toggleMenu} className="md:hidden">

@@ -3,7 +3,6 @@
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { footerNotes } from "../constant/footerNotes";
-import path from "path";
 const Footer = () => {
   const pathname = usePathname();
   const mainFooter = ["/", "/cashadvance"];
